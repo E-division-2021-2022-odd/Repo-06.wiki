@@ -1,6 +1,6 @@
- # Course project
- ## Team information
-
+ # Course project : Launching machine
+ ## Team 6
+ion
 SL.NO.|Rollno.|NAME|SRN NO.|E-mailid|
 |-----|-------|----|-------|--------|
 |1.|546|Anusha Potdar|01FE21BBT039|01fe21bbt039@kletech.ac.in|
